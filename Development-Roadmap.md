@@ -1,11 +1,9 @@
-### Kyrogiagen's Roadmap is quite ambitious, however the start will be the hard bit, later things should smooth out and updates (hopefully) will come faster when all the systems are properly coded and built in!
+Kyrogiagen's Roadmap is quite ambitious, however the start will be the hard bit, later things should smooth out and updates (hopefully) will come faster when all the systems are properly coded and built in!
 
 Without further Ado lets get into it!
 
 ## BETA (v0.0.1+)
 The first working version of Kyrogiagen, there is no guarantee of this being good, it will simply be a sprite mod at its most basic bare bones of the Glow Dragons. Mostly establishing the codebase to be prepared for future scaling of other species and future sprite additions.
-
-Minor updates planned
 - v0.1.0 Addition of more text replacements alongside more patrol art and some UI replacements.
 - v0.2.0 Addition of more of the previous and fully updated UI
 - v0.3.0 Addition of the species selection screen at clan creation, alongside full text replacement and more patrol art
@@ -16,6 +14,16 @@ Minor updates planned
 First full release of KyrogiaGen, from the beta adds Ruin Patrols alongside the lorebook.
 - v1.1.0 Bugfixes and tweaks based on player feedback
 
-## v2 BETA (1.2.0+)
+## v2 BETA (v1.2.0+)
 Beginning work on the next major update, its BETA will open once the Air Dragon sprites are completed 
 - v1.2.0 Lots of code-side changes will have been made, support for the additional dragon species will have been added alongside the species selection screen now being functional. The lorebook will also now be able to support different dragon species and change according to which species you're playing. 
+- v1.3.0 Leader's den update to generate outside groups and allow you to communicate with their leaders to discuss various diplomatic actions.
+- v1.4.0 More text replacements and patrol art, alongside updated ruins patrols for Air Dragons
+- v1.5.0 Addition of the Star Dragons plus complete text replacements for Air Dragons
+- v1.6.0 UI changes for Air and Star Dragons plus more patrol art
+- v1.7.0 Leader den update to allow the player to alter clan details and mass manage dragons.
+- v1.8.0 Complete text replacements for Star Dragons, finishing up Air Dragon patrol art, and Star Dragon patrol art being started
+- v1.9.0 Completed Star Dragon patrol art plus final touchups to the Leader den before the lock in and develop phase.
+
+## Whispering Peaks (v2.0.0)
+Full release of Air and Star Dragons, alongside diplomacy patrols for diplomats, going in and modifying groups to include a tab for other major kingdoms.
