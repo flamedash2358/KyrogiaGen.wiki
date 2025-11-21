@@ -27,3 +27,10 @@ Beginning work on the next major update, its BETA will open once the Air Dragon 
 
 ## Whispering Peaks (v2.0.0)
 Full release of Air and Star Dragons, alongside diplomacy patrols for diplomats, going in and modifying groups to include a tab for other major kingdoms.
+- v2.1.0 Bugfixes and tweaks based on player feedback
+
+## v3 BETA (v2.3.0+)
+Beta for the next update will open once the Frost Dragon sprites have been completed
+- v2.3.0 Updates to the difficulty screen will have been made, replacing Cruel Season with Eclipse's Bane, a hard mode that will either be equally as difficult if not more so. Alongside adding in a button that will be replacing the endless WIP of custom difficulties.
+- v2.4.0 Back to the text replacements and patrol art grind, most if not all the text replacements will be added this update
+- v2.5.0 
